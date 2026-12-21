@@ -1,22 +1,22 @@
 # 物流 AI 信息源新鲜度报告
 
-> 生成时间: 2026-12-15 06:29 UTC
-> 总信息源: 115 | ✅ 可达: 105 | ❌ 不可达: 10
+> 生成时间: 2026-12-21 18:50 UTC
+> 总信息源: 115 | ✅ 可达: 104 | ❌ 不可达: 11
 
 ## Tier 1 — 必读（10 条）
 
 | ID | 名称 | 类型 | 状态 | HTTP | 额外信息 |
 |---|------|------|------|------|----------|
-| T1-001 | Google OR-Tools | open_source_project | ✅ | 200 | ⭐ 14664 | 推送: 2026-12-14  |
-| T1-002 | PyVRP | open_source_project | ✅ | 200 | ⭐ 752 | 推送: 2026-12-14  |
-| T1-003 | LangGraph 1.0 + MCP | open_source_project | ✅ | 200 | ⭐ 46331 | 推送: 2026-12-14  |
+| T1-001 | Google OR-Tools | open_source_project | ✅ | 200 |  |
+| T1-002 | PyVRP | open_source_project | ✅ | 200 |  |
+| T1-003 | LangGraph 1.0 + MCP | open_source_project | ✅ | 200 |  |
 | T1-004 | Gartner Magic Quadrant & Suppl | industry_report | ✅ | 200 |  |
 | T1-005 | NVIDIA Isaac Sim / Omniverse | commercial_platform | ✅ | 200 |  |
 | T1-006 | Qwen3 / DeepSeek-V3 技术报告 | model_report | ✅ | 200 | 论文存在 |
-| T1-007 | PaddleOCR | open_source_project | ✅ | 200 | ⭐ 94463 | 推送: 2026-12-03  |
+| T1-007 | PaddleOCR | open_source_project | ✅ | 200 |  |
 | T1-008 | SupChain-Bench | academic_paper | ✅ | 200 | 论文存在 |
 | T1-009 | Sakana AI CoffeeBench | research_benchmark | ✅ | 200 |  |
-| T1-010 | Darts / GluonTS | open_source_project | ✅ | 200 | ⭐ 9622 | 推送: 2026-12-14  |
+| T1-010 | Darts / GluonTS | open_source_project | ✅ | 200 |  |
 
 ## Tier 2 — 强烈推荐（69 条）
 
@@ -105,7 +105,7 @@
 | T3-027 | JioNLP / APLT 中文地址解析项目 | open_source_project | ✅ | 200 |  |
 | T3-028 | HuggingFace Hub 数据集上传指南 | official_documentation | ✅ | 200 |  |
 | T3-029 | EU AI Act 物流 AI 合规解读 | policy_interpretation | ✅ | 200 |  |
-| T3-030 | MIT Center for Transportation  | academic | ✅ | 200 |  |
+| T3-030 | MIT Center for Transportation  | academic | ❌ | 0 |  |
 | T3-031 | CFLP 中国物流与采购联合会 | industry_association | ❌ | 0 |  |
 | T3-032 | 中国物流信息中心 | data_platform | ✅ | 200 |  |
 | T3-033 | 中国物流学会 | academic_organization | ❌ | 0 |  |
@@ -118,7 +118,7 @@
 | T3-040 | 江苏现代物流业协会 | provincial_association | ✅ | 200 |  |
 | T3-041 | 顺丰科技开放平台 | enterprise_api | ✅ | 200 |  |
 | T3-042 | 京东物流开放平台 | enterprise_api | ✅ | 200 |  |
-| T3-043 | 网经社物流科技报告 | industry_report | ✅ | 200 |  |
+| T3-043 | 网经社物流科技报告 | industry_report | ❌ | 0 |  |
 | T3-044 | 浙大物流与供应链学术会议 | academic_conference | ❌ | 403 |  |
 | T3-045 | CIFA 中国国际货运代理协会 | industry_association | ✅ | 200 |  |
 | T3-056 | 中国快递协会 CEA | industry_association | ✅ | 200 |  |
@@ -127,7 +127,7 @@
 | T3-059 | 中国集装箱行业协会 | industry_association | ✅ | 200 |  |
 | T3-060 | CIFA 中国国际货运代理协会 | industry_association | ✅ | 200 |  |
 | T3-073 | 区块链供应链市场报告 SNS | industry_report | ✅ | 200 |  |
-| T3-089 | 数字货运匹配市场 9.62B→36.61B | industry_report | ❌ | 403 |  |
+| T3-089 | 数字货运匹配市场 9.62B→36.61B | industry_report | ✅ | 200 |  |
 | T3-093 | ShipBob 3PL | commercial_platform | ✅ | 200 |  |
 | T3-094 | Stord 云供应链 | commercial_platform | ✅ | 200 |  |
 | T3-095 | 满帮集团 Full Truck Alliance | commercial_platform | ✅ | 200 |  |
@@ -137,12 +137,16 @@
 
 - **T3-023 CFLP（中国物流与采购联合会）报告** — <urlopen error timed out>
   - URL: https://www.cflp.org.cn
+- **T3-030 MIT Center for Transportation & Logistics 课程/论文** — <urlopen error timed out>
+  - URL: https://ctl.mit.edu
 - **T3-031 CFLP 中国物流与采购联合会** — <urlopen error timed out>
   - URL: http://www.chinawuliu.com.cn
 - **T3-033 中国物流学会** — <urlopen error timed out>
   - URL: http://csl.chinawuliu.com.cn
 - **T3-035 《中国管理科学》** — HTTP Error 403: 
   - URL: https://www.zgglkx.com
+- **T3-043 网经社物流科技报告** — HTTP Error 405: Not Allowed
+  - URL: https://tidenews.com.cn/tmh_news.html?id=69e5da665944a20001e2ad3b
 - **T3-044 浙大物流与供应链学术会议** — HTTP Error 403: Forbidden
   - URL: http://www.som.zju.edu.cn/2025/0925/c63484a3085773/page.htm
 - **T2-051 Transportation Research Part E: Logistics** — HTTP Error 403: Forbidden
@@ -153,8 +157,6 @@
   - URL: https://www.sciencedirect.com/journal/european-journal-of-operational-research
 - **T2-085 TOS市场 .8B→1.4B** — HTTP Error 404: Not Found
   - URL: https://marketintelo.com/report/terminal-operating-system-software-market
-- **T3-089 数字货运匹配市场 9.62B→36.61B** — HTTP Error 403: Forbidden
-  - URL: https://www.mordorintelligence.com/industry-reports/digital-freight-matching-platforms-market
 
 ## 🔄 需要关注更新
 
@@ -168,11 +170,11 @@
 - **T2-019 Chronos / TimesFM / Moirai 论文** — 类型: academic_paper，建议检查是否有新版发布
 - **T2-020 Stanford — Learning Production Functions for Supply Chains with GNNs (AAAI 2025)** — 类型: academic_paper，建议检查是否有新版发布
 - **T3-021 菜鸟 / 京东 / 顺丰物流大模型公开介绍** — 类型: enterprise_release，建议检查是否有新版发布
-- **T3-043 网经社物流科技报告** — 类型: industry_report，建议检查是否有新版发布
 - **T2-047 VLM综述论文 (arXiv:2501.02189)** — 类型: academic_paper，建议检查是否有新版发布
 - **T2-069 LLMs for Supply Chain Management (arXiv:2505.18597)** — 类型: academic_paper，建议检查是否有新版发布
 - **T2-070 LNN+XGBoost 供应链牛鞭效应 (arXiv)** — 类型: academic_paper，建议检查是否有新版发布
 - **T3-073 区块链供应链市场报告 SNS** — 类型: industry_report，建议检查是否有新版发布
+- **T3-089 数字货运匹配市场 9.62B→36.61B** — 类型: industry_report，建议检查是否有新版发布
 - **T3-116 Swiss Post AI关税分类** — 类型: industry_report，建议检查是否有新版发布
 
 ---
