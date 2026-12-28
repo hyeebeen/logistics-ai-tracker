@@ -1,32 +1,32 @@
 # 物流 AI 信息源新鲜度报告
 
-> 生成时间: 2026-12-21 18:50 UTC
+> 生成时间: 2026-12-28 19:58 UTC
 > 总信息源: 115 | ✅ 可达: 104 | ❌ 不可达: 11
 
 ## Tier 1 — 必读（10 条）
 
 | ID | 名称 | 类型 | 状态 | HTTP | 额外信息 |
 |---|------|------|------|------|----------|
-| T1-001 | Google OR-Tools | open_source_project | ✅ | 200 |  |
-| T1-002 | PyVRP | open_source_project | ✅ | 200 |  |
-| T1-003 | LangGraph 1.0 + MCP | open_source_project | ✅ | 200 |  |
+| T1-001 | Google OR-Tools | open_source_project | ✅ | 200 | ⭐ 16440 | 推送: 2026-12-28  |
+| T1-002 | PyVRP | open_source_project | ✅ | 200 | ⭐ 757 | 推送: 2026-12-28  |
+| T1-003 | LangGraph 1.0 + MCP | open_source_project | ✅ | 200 | ⭐ 46917 | 推送: 2026-12-28  |
 | T1-004 | Gartner Magic Quadrant & Suppl | industry_report | ✅ | 200 |  |
 | T1-005 | NVIDIA Isaac Sim / Omniverse | commercial_platform | ✅ | 200 |  |
 | T1-006 | Qwen3 / DeepSeek-V3 技术报告 | model_report | ✅ | 200 | 论文存在 |
-| T1-007 | PaddleOCR | open_source_project | ✅ | 200 |  |
+| T1-007 | PaddleOCR | open_source_project | ✅ | 200 | ⭐ 95098 | 推送: 2026-12-03  |
 | T1-008 | SupChain-Bench | academic_paper | ✅ | 200 | 论文存在 |
 | T1-009 | Sakana AI CoffeeBench | research_benchmark | ✅ | 200 |  |
-| T1-010 | Darts / GluonTS | open_source_project | ✅ | 200 |  |
+| T1-010 | Darts / GluonTS | open_source_project | ✅ | 200 | ⭐ 9642 | 推送: 2026-12-25  |
 
 ## Tier 2 — 强烈推荐（69 条）
 
 | ID | 名称 | 类型 | 状态 | HTTP | 额外信息 |
 |---|------|------|------|------|----------|
-| T2-011 | Milvus / Qdrant | open_source_project | ✅ | 200 |  |
-| T2-012 | PostGIS / GeoPandas / H3 | open_source_project | ✅ | 200 |  |
-| T2-013 | SUMO / MATSim | open_source_project | ✅ | 200 |  |
-| T2-014 | LlamaIndex / Unstract / MinerU | open_source_project | ✅ | 200 |  |
-| T2-015 | MLflow / Langfuse / DeepEval | open_source_project | ✅ | 200 |  |
+| T2-011 | Milvus / Qdrant | open_source_project | ✅ | 200 | ⭐ 46962 | 推送: 2026-12-28  |
+| T2-012 | PostGIS / GeoPandas / H3 | open_source_project | ✅ | 200 | ⭐ 2295 | 推送: 2026-12-28  |
+| T2-013 | SUMO / MATSim | open_source_project | ✅ | 200 | ⭐ 4353 | 推送: 2026-12-28  |
+| T2-014 | LlamaIndex / Unstract / MinerU | open_source_project | ✅ | 200 | ⭐ 53415 | 推送: 2026-12-22  |
+| T2-015 | MLflow / Langfuse / DeepEval | open_source_project | ✅ | 200 | ⭐ 30740 | 推送: 2026-12-28  |
 | T2-016 | Kool et al. 'Attention, Learn  | academic_paper | ✅ | 200 | 论文存在 |
 | T2-017 | Vinyals et al. 'Pointer Networ | academic_paper | ✅ | 200 | 论文存在 |
 | T2-018 | 'Neural Combinatorial Optimiza | academic_paper | ✅ | 200 | 论文存在 |
@@ -34,26 +34,26 @@
 | T2-020 | Stanford — Learning Production | academic_paper | ✅ | 200 | 论文存在 |
 | T2-046 | FriendliAI 工业检测VLM博客 | technical_blog | ✅ | 200 |  |
 | T2-047 | VLM综述论文 (arXiv:2501.02189) | academic_paper | ✅ | 200 | 论文存在 |
-| T2-048 | deepsense-ai Agent仿真基准 | open_source_project | ✅ | 200 |  |
-| T2-049 | awesome-instruction-datasets | open_source_project | ✅ | 200 |  |
+| T2-048 | deepsense-ai Agent仿真基准 | open_source_project | ✅ | 200 | ⭐ 10 | 推送: 2026-04-29  |
+| T2-049 | awesome-instruction-datasets | open_source_project | ✅ | 200 | ⭐ 758 | 推送: 2026-06-17  |
 | T2-050 | LLaMA Factory | open_source_project | ✅ | 200 |  |
 | T2-051 | Transportation Research Part E | academic_journal | ❌ | 403 |  |
 | T2-052 | INFORMS M&SOM | academic_journal | ❌ | 403 |  |
 | T2-053 | IEEE T-ITS | academic_journal | ✅ | 200 |  |
 | T2-054 | EJOR European J Operational Re | academic_journal | ❌ | 403 |  |
 | T2-055 | EURO Association of European O | academic | ✅ | 200 |  |
-| T2-061 | Pyomo | open_source_project | ✅ | 200 |  |
-| T2-062 | HiGHS | open_source_project | ✅ | 200 |  |
-| T2-063 | Timefold Solver | open_source_project | ✅ | 200 |  |
+| T2-061 | Pyomo | open_source_project | ✅ | 200 | ⭐ 2593 | 推送: 2026-12-18  |
+| T2-062 | HiGHS | open_source_project | ✅ | 200 | ⭐ 2040 | 推送: 2026-12-28  |
+| T2-063 | Timefold Solver | open_source_project | ✅ | 200 | ⭐ 1911 | 推送: 2026-12-28  |
 | T2-064 | SCIP Optimization Suite | open_source_project | ✅ | 200 |  |
-| T2-065 | Microsoft MARO | open_source_project | ✅ | 200 |  |
-| T2-066 | OR-Gym | open_source_project | ✅ | 200 |  |
-| T2-067 | salabim 离散事件仿真 | open_source_project | ✅ | 200 |  |
-| T2-068 | openWMS 开源WMS | open_source_project | ✅ | 200 |  |
+| T2-065 | Microsoft MARO | open_source_project | ✅ | 200 | ⭐ 922 | 推送: 2025-04-24 📦 已归档 |
+| T2-066 | OR-Gym | open_source_project | ✅ | 200 | ⭐ 461 | 推送: 2023-10-12  |
+| T2-067 | salabim 离散事件仿真 | open_source_project | ✅ | 200 | ⭐ 417 | 推送: 2026-05-29  |
+| T2-068 | openWMS 开源WMS | open_source_project | ✅ | 200 | ⭐ 779 | 推送: 2026-07-13  |
 | T2-069 | LLMs for Supply Chain Manageme | academic_paper | ✅ | 200 | 论文存在 |
 | T2-070 | LNN+XGBoost 供应链牛鞭效应 (arXiv) | academic_paper | ✅ | 200 | 论文存在 |
 | T2-071 | IBM Food Trust Blockchain | commercial_platform | ✅ | 200 |  |
-| T2-072 | Supply-Chain-Blockchain DApp ( | open_source_project | ✅ | 200 |  |
+| T2-072 | Supply-Chain-Blockchain DApp ( | open_source_project | ✅ | 200 | ⭐ 122 | 推送: 2026-06-05  |
 | T2-074 | GHG Protocol Scope 3 | standard | ✅ | 200 |  |
 | T2-075 | EcoTransIT World | commercial_platform | ✅ | 200 |  |
 | T2-076 | Smart Freight Centre | industry_association | ✅ | 200 |  |
@@ -69,8 +69,8 @@
 | T2-086 | Optoro Returns RMS | commercial_platform | ✅ | 200 |  |
 | T2-087 | Loop Returns Platform | commercial_platform | ✅ | 200 |  |
 | T2-088 | Uber Freight | commercial_platform | ✅ | 200 |  |
-| T2-090 | Apache OFBiz | open_source_project | ✅ | 200 |  |
-| T2-091 | ModernWMS (GitHub) | open_source_project | ✅ | 200 |  |
+| T2-090 | Apache OFBiz | open_source_project | ✅ | 200 | ⭐ 1192 | 推送: 2026-12-26  |
+| T2-091 | ModernWMS (GitHub) | open_source_project | ✅ | 200 | ⭐ 1838 | 推送: 2025-06-22  |
 | T2-096 | anyLogistix Supply Chain Twin | commercial_platform | ✅ | 200 |  |
 | T2-097 | SAP Taulia | commercial_platform | ✅ | 200 |  |
 | T2-098 | C2FO | commercial_platform | ✅ | 200 |  |
@@ -101,11 +101,11 @@
 | T3-023 | CFLP（中国物流与采购联合会）报告 | industry_association | ❌ | 0 |  |
 | T3-024 | Project44 Blog — Movement 平台 & | enterprise_blog | ✅ | 200 |  |
 | T3-025 | Locus Robotics / Covariant / S | enterprise_resource | ✅ | 200 |  |
-| T3-026 | Awesome-Chinese-LLM GitHub 仓库 | open_source_project | ✅ | 200 |  |
-| T3-027 | JioNLP / APLT 中文地址解析项目 | open_source_project | ✅ | 200 |  |
+| T3-026 | Awesome-Chinese-LLM GitHub 仓库 | open_source_project | ✅ | 200 | ⭐ 22784 | 推送: 2026-05-10  |
+| T3-027 | JioNLP / APLT 中文地址解析项目 | open_source_project | ✅ | 200 | ⭐ 3882 | 推送: 2026-12-26  |
 | T3-028 | HuggingFace Hub 数据集上传指南 | official_documentation | ✅ | 200 |  |
 | T3-029 | EU AI Act 物流 AI 合规解读 | policy_interpretation | ✅ | 200 |  |
-| T3-030 | MIT Center for Transportation  | academic | ❌ | 0 |  |
+| T3-030 | MIT Center for Transportation  | academic | ✅ | 200 |  |
 | T3-031 | CFLP 中国物流与采购联合会 | industry_association | ❌ | 0 |  |
 | T3-032 | 中国物流信息中心 | data_platform | ✅ | 200 |  |
 | T3-033 | 中国物流学会 | academic_organization | ❌ | 0 |  |
@@ -115,7 +115,7 @@
 | T3-037 | 广东省物流行业协会 | provincial_association | ✅ | 200 |  |
 | T3-038 | 四川省现代物流协会 | provincial_association | ✅ | 200 |  |
 | T3-039 | 浙江省物流协会 | provincial_association | ✅ | 200 |  |
-| T3-040 | 江苏现代物流业协会 | provincial_association | ✅ | 200 |  |
+| T3-040 | 江苏现代物流业协会 | provincial_association | ❌ | 503 |  |
 | T3-041 | 顺丰科技开放平台 | enterprise_api | ✅ | 200 |  |
 | T3-042 | 京东物流开放平台 | enterprise_api | ✅ | 200 |  |
 | T3-043 | 网经社物流科技报告 | industry_report | ❌ | 0 |  |
@@ -137,14 +137,14 @@
 
 - **T3-023 CFLP（中国物流与采购联合会）报告** — <urlopen error timed out>
   - URL: https://www.cflp.org.cn
-- **T3-030 MIT Center for Transportation & Logistics 课程/论文** — <urlopen error timed out>
-  - URL: https://ctl.mit.edu
 - **T3-031 CFLP 中国物流与采购联合会** — <urlopen error timed out>
   - URL: http://www.chinawuliu.com.cn
 - **T3-033 中国物流学会** — <urlopen error timed out>
   - URL: http://csl.chinawuliu.com.cn
 - **T3-035 《中国管理科学》** — HTTP Error 403: 
   - URL: https://www.zgglkx.com
+- **T3-040 江苏现代物流业协会** — HTTP Error 503: Service Unavailable
+  - URL: http://www.56home.org
 - **T3-043 网经社物流科技报告** — HTTP Error 405: Not Allowed
   - URL: https://tidenews.com.cn/tmh_news.html?id=69e5da665944a20001e2ad3b
 - **T3-044 浙大物流与供应链学术会议** — HTTP Error 403: Forbidden
